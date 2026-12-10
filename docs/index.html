@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Narrative Weather — where is crypto attention moving?</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Solana Narrative Weather</h1>
+  <p class="tagline">Which crypto narratives are heating up, which are cooling down — and how healthy is the Solana ecosystem underneath?</p>
+  <p id="meta" class="meta">Static demo snapshot — recorded data, not live.</p>
+</header>
+
+<main>
+  <section aria-labelledby="card-h">
+    <h2 id="card-h">Today's weather report</h2>
+    <div class="card">
+      <p id="daily-card">…</p>
+      <button id="copy-card" type="button">Copy summary</button>
+      <span id="copy-status" role="status"></span>
+    </div>
+  </section>
+
+  <section aria-labelledby="sectors-h">
+    <h2 id="sectors-h">Narrative sectors (24h)</h2>
+    <p class="note">Sector market caps are global CoinGecko categories (Solana Meme is Solana-specific). Temperature = 24h market-cap change: hot ≥ +3%, warm ≥ +0.5%, mild within ±0.5%, cool &gt; −3%, cold ≤ −3%.</p>
+    <div id="chart" class="card" role="img" aria-label="Bar chart of sector 24h changes"></div>
+    <div id="sectors" class="grid"></div>
+  </section>
+
+  <section aria-labelledby="breadth-h">
+    <h2 id="breadth-h">Solana ecosystem breadth</h2>
+    <div id="breadth" class="card"></div>
+    <h3>Top movers among the top 50 (24h)</h3>
+    <ul id="movers"></ul>
+  </section>
+
+  <section aria-labelledby="pools-h">
+    <h2 id="pools-h">Trending Solana pools (on-chain)</h2>
+    <ul id="pools"></ul>
+  </section>
+</main>
+
+<footer>
+  <p>Powered by CoinGecko API. Descriptive data only — not financial advice, no signals, no recommendations.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

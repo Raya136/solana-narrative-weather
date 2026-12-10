@@ -1,0 +1,81 @@
+:root {
+  --bg: #faf6ee;
+  --ink: #2b2118;
+  --muted: #6f6152;
+  --accent: #b7791f;
+  --card: #fffdf8;
+  --border: #e6dcc8;
+  --hot: #c2410c;
+  --warm: #d97706;
+  --mild: #78716c;
+  --cool: #0369a1;
+  --cold: #1d4ed8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  max-width: 960px;
+  padding: 24px 16px 48px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.5;
+}
+h1 { font-size: 2.2rem; margin-bottom: 4px; }
+h2 { margin-top: 36px; border-bottom: 2px solid var(--accent); padding-bottom: 4px; }
+.tagline { font-size: 1.1rem; color: var(--muted); }
+.meta, .note { color: var(--muted); font-size: 0.9rem; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+#daily-card { font-size: 1.15rem; }
+button {
+  font: inherit;
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+.sector {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 6px solid var(--mild);
+  border-radius: 12px;
+  padding: 12px;
+}
+.sector h3 { margin: 0 0 4px; font-size: 1rem; }
+.sector p { margin: 2px 0; font-size: 0.92rem; }
+.sector .temp { font-weight: bold; font-size: 1.05rem; }
+.temp-hot { border-top-color: var(--hot); }
+.temp-hot .temp { color: var(--hot); }
+.temp-warm { border-top-color: var(--warm); }
+.temp-warm .temp { color: var(--warm); }
+.temp-cool { border-top-color: var(--cool); }
+.temp-cool .temp { color: var(--cool); }
+.temp-cold { border-top-color: var(--cold); }
+.temp-cold .temp { color: var(--cold); }
+ul { padding-left: 20px; }
+footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+
+#chart { margin-bottom: 16px; }
+.bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; }
+.bar-label { flex: 0 0 150px; font-size: 0.92rem; text-align: right; }
+.bar-track { flex: 1; background: #f0e7d3; border-radius: 6px; height: 18px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 6px; min-width: 2px; }
+.bar-fill.temp-hot { background: var(--hot); }
+.bar-fill.temp-warm { background: var(--warm); }
+.bar-fill.temp-mild { background: var(--mild); }
+.bar-fill.temp-cool { background: var(--cool); }
+.bar-fill.temp-cold { background: var(--cold); }
+.bar-value { flex: 0 0 70px; font-size: 0.92rem; font-weight: bold; }
+@media (max-width: 560px) { .bar-label { flex-basis: 100px; } }
