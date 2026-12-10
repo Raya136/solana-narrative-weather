@@ -1,0 +1,13 @@
+{
+  "name": "solana-narrative-weather",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Narrative rotation weather map for crypto sectors with Solana ecosystem breadth and on-chain pool activity. Descriptive data only, powered by the CoinGecko API.",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "start:live": "MODE=live node server.js",
+    "test": "node --test test/weather.test.js test/server.test.js test/demo.test.js"
+  }
+}
