@@ -1,0 +1,269 @@
+{
+  "recorded_at": "2026-12-10T17:30:13.391Z",
+  "source": "recorded CoinGecko API responses (minimized)",
+  "sectors": [
+    {
+      "id": "ai-agents",
+      "label": "AI Agents",
+      "market_cap_usd": 2560713013.1716914,
+      "volume_24h_usd": 316339330.83553046,
+      "change_24h_pct": 3.6669471786380186,
+      "temperature": "hot"
+    },
+    {
+      "id": "artificial-intelligence",
+      "label": "Artificial Intelligence",
+      "market_cap_usd": 15219375870.219948,
+      "volume_24h_usd": 1620497940.237483,
+      "change_24h_pct": -1.5151273574606223,
+      "temperature": "cool"
+    },
+    {
+      "id": "decentralized-finance-defi",
+      "label": "DeFi",
+      "market_cap_usd": 49130813256.43536,
+      "volume_24h_usd": 3934119601.6274986,
+      "change_24h_pct": -0.2535976820829748,
+      "temperature": "mild"
+    },
+    {
+      "id": "decentralized-exchange",
+      "label": "DEX",
+      "market_cap_usd": 23334934053.232395,
+      "volume_24h_usd": 1699583302.5517676,
+      "change_24h_pct": -1.868813620471152,
+      "temperature": "cool"
+    },
+    {
+      "id": "lending-borrowing",
+      "label": "Lending",
+      "market_cap_usd": 3376552161.9114785,
+      "volume_24h_usd": 259032237.00229204,
+      "change_24h_pct": 0.7632490495797553,
+      "temperature": "warm"
+    },
+    {
+      "id": "real-world-assets-rwa",
+      "label": "Real World Assets",
+      "market_cap_usd": 68836555004.23322,
+      "volume_24h_usd": 3125085988.531338,
+      "change_24h_pct": -0.9196455432134069,
+      "temperature": "cool"
+    },
+    {
+      "id": "depin",
+      "label": "DePIN",
+      "market_cap_usd": 6355575233.970746,
+      "volume_24h_usd": 487574181.74477714,
+      "change_24h_pct": -1.9103835573168366,
+      "temperature": "cool"
+    },
+    {
+      "id": "gaming",
+      "label": "Gaming",
+      "market_cap_usd": 2450667030.604946,
+      "volume_24h_usd": 326659226.46649826,
+      "change_24h_pct": -1.809807745687039,
+      "temperature": "cool"
+    },
+    {
+      "id": "meme-token",
+      "label": "Meme",
+      "market_cap_usd": 17358950796.39981,
+      "volume_24h_usd": 1330353808.848052,
+      "change_24h_pct": -2.372131166752455,
+      "temperature": "cool"
+    },
+    {
+      "id": "solana-meme-coins",
+      "label": "Solana Meme",
+      "market_cap_usd": 1658837072.1674063,
+      "volume_24h_usd": 292691181.27180743,
+      "change_24h_pct": -1.1875171499356458,
+      "temperature": "cool"
+    },
+    {
+      "id": "non-fungible-tokens-nft",
+      "label": "NFT",
+      "market_cap_usd": 3046021589.8286295,
+      "volume_24h_usd": 448131026.26149887,
+      "change_24h_pct": -0.7568526887409787,
+      "temperature": "cool"
+    },
+    {
+      "id": "liquid-staking",
+      "label": "Liquid Staking",
+      "market_cap_usd": 887710935.8930621,
+      "volume_24h_usd": 230037115.8209032,
+      "change_24h_pct": -1.1055714465419066,
+      "temperature": "cool"
+    }
+  ],
+  "breadth": {
+    "tracked": 50,
+    "green_24h": 13,
+    "green_7d": 17,
+    "median_change_24h_pct": -0.03823,
+    "top_movers": [
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "change_24h_pct": 4.12365
+      },
+      {
+        "symbol": "PYTH",
+        "name": "Pyth Network",
+        "change_24h_pct": 2.57766
+      },
+      {
+        "symbol": "AAVE",
+        "name": "Aave",
+        "change_24h_pct": 1.25743
+      },
+      {
+        "symbol": "SUSDAI",
+        "name": "Staked USDai",
+        "change_24h_pct": 0.07392
+      },
+      {
+        "symbol": "APXUSD",
+        "name": "apxUSD",
+        "change_24h_pct": 0.04212
+      }
+    ]
+  },
+  "pools": [
+    {
+      "name": "TWO / SOL",
+      "volume_24h_usd": 4249319.74926013,
+      "change_24h_pct": 952.88
+    },
+    {
+      "name": "CLAUDIA / SOL",
+      "volume_24h_usd": 1156127.14751014,
+      "change_24h_pct": -12.33
+    },
+    {
+      "name": "QEPE / WBTC",
+      "volume_24h_usd": 6054695.87155215,
+      "change_24h_pct": 968.674
+    },
+    {
+      "name": "TripleT / SOL",
+      "volume_24h_usd": 766289.940304947,
+      "change_24h_pct": 13.083
+    },
+    {
+      "name": "STONK / SOL",
+      "volume_24h_usd": 1449368.49015315,
+      "change_24h_pct": -2.501
+    },
+    {
+      "name": "SI / NVDAx",
+      "volume_24h_usd": 281076.843062549,
+      "change_24h_pct": -13.065
+    },
+    {
+      "name": "QNTS / SOL",
+      "volume_24h_usd": 1801014.00527231,
+      "change_24h_pct": 947.506
+    },
+    {
+      "name": "Punch / SOL",
+      "volume_24h_usd": 317116.402453467,
+      "change_24h_pct": 59.087
+    }
+  ],
+  "global": {
+    "total_market_cap_usd": 1765217031957.894,
+    "market_cap_change_24h_pct": -6.640565417880547,
+    "btc_dominance_pct": 54.29295355526423
+  },
+  "daily_card": "Crypto market cap -6.64% in 24h (BTC dominance 54.3%). Warmest narrative: AI Agents +3.67%. Coldest: Meme -2.37%. Solana breadth: 13 of 50 top ecosystem coins green in 24h, 17 of 50 green over 7d. Descriptive data only, not financial advice. Powered by CoinGecko API.",
+  "bars": [
+    {
+      "label": "AI Agents",
+      "change_24h_pct": 3.6669471786380186,
+      "temperature": "hot",
+      "width_pct": 100,
+      "direction": "up"
+    },
+    {
+      "label": "Lending",
+      "change_24h_pct": 0.7632490495797553,
+      "temperature": "warm",
+      "width_pct": 21,
+      "direction": "up"
+    },
+    {
+      "label": "DeFi",
+      "change_24h_pct": -0.2535976820829748,
+      "temperature": "mild",
+      "width_pct": 7,
+      "direction": "down"
+    },
+    {
+      "label": "NFT",
+      "change_24h_pct": -0.7568526887409787,
+      "temperature": "cool",
+      "width_pct": 21,
+      "direction": "down"
+    },
+    {
+      "label": "Real World Assets",
+      "change_24h_pct": -0.9196455432134069,
+      "temperature": "cool",
+      "width_pct": 25,
+      "direction": "down"
+    },
+    {
+      "label": "Liquid Staking",
+      "change_24h_pct": -1.1055714465419066,
+      "temperature": "cool",
+      "width_pct": 30,
+      "direction": "down"
+    },
+    {
+      "label": "Solana Meme",
+      "change_24h_pct": -1.1875171499356458,
+      "temperature": "cool",
+      "width_pct": 32,
+      "direction": "down"
+    },
+    {
+      "label": "Artificial Intelligence",
+      "change_24h_pct": -1.5151273574606223,
+      "temperature": "cool",
+      "width_pct": 41,
+      "direction": "down"
+    },
+    {
+      "label": "Gaming",
+      "change_24h_pct": -1.809807745687039,
+      "temperature": "cool",
+      "width_pct": 49,
+      "direction": "down"
+    },
+    {
+      "label": "DEX",
+      "change_24h_pct": -1.868813620471152,
+      "temperature": "cool",
+      "width_pct": 51,
+      "direction": "down"
+    },
+    {
+      "label": "DePIN",
+      "change_24h_pct": -1.9103835573168366,
+      "temperature": "cool",
+      "width_pct": 52,
+      "direction": "down"
+    },
+    {
+      "label": "Meme",
+      "change_24h_pct": -2.372131166752455,
+      "temperature": "cool",
+      "width_pct": 65,
+      "direction": "down"
+    }
+  ]
+}
